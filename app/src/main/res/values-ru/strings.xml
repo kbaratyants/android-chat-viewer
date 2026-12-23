@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Чаты</string>
+    <string name="select_chat">Выберите чат</string>
+    <string name="back_to_chats">К списку чатов</string>
+    <string name="close_image">Закрыть картинку</string>
+    <string name="image_from">Картинка от %s</string>
+    <string name="load_failed">Не удалось загрузить</string>
+    <string name="retry">Повторить</string>
+    <string name="no_channels">Чатов пока нет</string>
+    <string name="no_messages">Сообщений пока нет</string>
+    <string name="unsupported_message">Неподдерживаемое сообщение</string>
 </resources>

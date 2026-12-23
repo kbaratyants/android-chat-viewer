@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Chats</string>
+    <string name="select_chat">Select a chat</string>
+    <string name="back_to_chats">Back to chats</string>
+    <string name="close_image">Close image</string>
+    <string name="image_from">Image from %s</string>
+    <string name="load_failed">Failed to load</string>
+    <string name="retry">Retry</string>
+    <string name="no_channels">No chats yet</string>
+    <string name="no_messages">No messages yet</string>
+    <string name="unsupported_message">Unsupported message</string>
 </resources>
